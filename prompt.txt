@@ -1,0 +1,1 @@
+[make-me-model](slashCommand;make-me-model) make me a model called Ave 100M, a reasoning MoE trained on a tesla M10 using https://github.com/prankapple/paralelism [/grill-me](slashCommand;grill-me) what you need to know
